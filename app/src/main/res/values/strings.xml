@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">gvg</string>
+    <string name="detalleOpcional">Detalle (opcional)</string>
+    <string name="cat">Categoría</string>
+    <string name="dateHint">Fecha (yyyy-MM-dd)</string>
+    <string name="monto">Monto</string>
+    <string name="save">Guardar</string>
+    <string name="expense">Gasto</string>
+    <string name="income">Ingreso</string>
+    <string name="comida">Comida</string>
+
+</resources>

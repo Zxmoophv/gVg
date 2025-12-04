@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="Verde_profesional">#2E7D32</color>
+    <color name="Verde_oscuro_elegante">#1B5E20</color>
+    <color name="Rojo_financiero">#D32F2F</color>
+    <color name="Rojo_Sobrio">#C62828</color>
+    <color name="Azul_Profesional">#1565C0</color>
+    <color name="Gris_oscuro_Elegante">#424242</color>
+    <color name="Gris_Claro">#757575</color>
+    <color name="Balance_Negativo">#D50000</color>
+    <color name="Balance_Positivo">#1A1A1A</color>
+
+</resources>
